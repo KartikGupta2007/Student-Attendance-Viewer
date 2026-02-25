@@ -112,7 +112,6 @@ function Middle() {
                     transition: "all 0.3s ease",
                     textTransform: "uppercase",
                     letterSpacing: "0.5px",
-                    boxShadow: filter === type ? "0 2px 8px rgba(0,0,0,0.15)" : "none",
                 }}
                 onMouseEnter={(e) => {
                     if (filter !== type) {
